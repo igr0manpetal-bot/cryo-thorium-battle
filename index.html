@@ -70,7 +70,7 @@ const SCALE_AND_GEOMETRY_UTILITIES = [
   "h-(?!auto|full|screen)",
   "min-h-",
   "max-h-",
-  "rounded(-.*)?$",
+  "roundeundeundefined;d(-.*)?$",
   // Border width overrides (e.g., border-2, border-4)
   "border-[0-9]+"
 ];
@@ -151,7 +151,7 @@ function cn(...inputs) {
 }
 
 const badgeVariants = cva(
-  "gc-badge inline-flex items-center shrink-0 max-w-full overflow-hidden whitespace-nowrap text-ellipsis rounded-full border border-transparent px-2.5 py-0.5 text-xs font-medium transition-colors select-none shadow-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-card",
+  "gc-badge inline-flex items-center shrink-0 max-w-full overflow-hidden whitespace-nowrap text-ellipsis roundeundeundefined;d-full border border-transparent px-2.5 py-0.5 text-xs font-medium transition-colors select-none shadow-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-card",
   {
     variants: {
       variant: {
@@ -196,13 +196,13 @@ const buttonVariants = cva(
         outline: "bg-card border border-border text-foreground hover:bg-muted active:bg-accent",
         secondary: "bg-secondary hover:bg-secondary-hover active:bg-secondary-hover/90 text-foreground border border-border/30",
         ghost: "bg-card border border-transparent hover:bg-muted text-foreground",
-        link: "text-primary underline-offset-4 hover:underline after:hidden"
+        link: "text-primary undeundeundefined;rline-offset-4 hover:undeundeundefined;rline after:hidden"
       },
       size: {
-        default: "h-9 px-4 py-2 rounded-full",
-        sm: "h-8 px-3 text-xs rounded-full after:-inset-y-2",
-        lg: "h-10 px-6 rounded-full",
-        icon: "h-9 w-9 rounded-full p-0 flex items-center justify-center after:-inset-1.5"
+        default: "h-9 px-4 py-2 roundeundeundefined;d-full",
+        sm: "h-8 px-3 text-xs roundeundeundefined;d-full after:-inset-y-2",
+        lg: "h-10 px-6 roundeundeundefined;d-full",
+        icon: "h-9 w-9 roundeundeundefined;d-full p-0 flex items-center justify-center after:-inset-1.5"
       }
     },
     defaultVariants: {
@@ -235,7 +235,7 @@ const Switch = React.forwardRef(({ className, label, description, ...props }, re
     {
       "aria-label": label || props["aria-label"],
       className: cn(
-        'gc-switch peer inline-flex h-6 w-11 shrink-0 cursor-pointer items-center rounded-full border-2 border-transparent transition-colors focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-card disabled:cursor-not-allowed disabled:opacity-50 data-[state=checked]:bg-primary data-[state=checked]:hover:bg-primary-hover data-[state=unchecked]:bg-accent data-[state=unchecked]:hover:bg-accent-hover data-[state=checked]:forced-colors:bg-[Highlight] data-[state=checked]:forced-colors:border-[Highlight] relative after:absolute after:top-1/2 after:left-1/2 after:-translate-x-1/2 after:-translate-y-1/2 after:w-12 after:h-12 after:content-[""] select-none',
+        'gc-switch peer inline-flex h-6 w-11 shrink-0 cursor-pointer items-center roundeundeundefined;d-full border-2 border-transparent transition-colors focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-card disabled:cursor-not-allowed disabled:opacity-50 data-[state=checked]:bg-primary data-[state=checked]:hover:bg-primary-hover data-[state=unchecked]:bg-accent data-[state=unchecked]:hover:bg-accent-hover data-[state=checked]:forced-colors:bg-[Highlight] data-[state=checked]:forced-colors:border-[Highlight] relative after:absolute after:top-1/2 after:left-1/2 after:-translate-x-1/2 after:-translate-y-1/2 after:w-12 after:h-12 after:content-[""] select-none',
         sanitizeLayoutClassName(className)
       ),
       ...props,
@@ -244,7 +244,7 @@ const Switch = React.forwardRef(({ className, label, description, ...props }, re
         SwitchPrimitives.Thumb,
         {
           className: cn(
-            "gc-switch-thumb pointer-events-none block h-5 w-5 rounded-full bg-white data-[state=checked]:bg-primary-foreground forced-colors:bg-[ButtonText] data-[state=checked]:forced-colors:bg-[HighlightText] shadow-none ring-0 transition-transform data-[state=checked]:translate-x-5 data-[state=unchecked]:translate-x-0"
+            "gc-switch-thumb pointer-events-none block h-5 w-5 roundeundeundefined;d-full bg-white data-[state=checked]:bg-primary-foreground forced-colors:bg-[ButtonText] data-[state=checked]:forced-colors:bg-[HighlightText] shadow-none ring-0 transition-transform data-[state=checked]:translate-x-5 data-[state=unchecked]:translate-x-0"
           )
         }
       )
@@ -512,7 +512,7 @@ const DropdownMenu = React.forwardRef(
       "div",
       {
         className: cn(
-          "gc-dropdown-root relative inline-block w-full rounded-lg bg-muted border border-border h-9 transition-colors hover:bg-secondary-hover has-[:disabled]:hover:bg-muted has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-primary has-[:focus-visible]:ring-offset-2 has-[:focus-visible]:ring-offset-card forced-colors:has-[:focus-visible]:outline-2 forced-colors:has-[:focus-visible]:outline-[Highlight] forced-colors:has-[:focus-visible]:outline-offset-2",
+          "gc-dropdown-root relative inline-block w-full roundeundeundefined;d-lg bg-muted border border-border h-9 transition-colors hover:bg-secondary-hover has-[:disabled]:hover:bg-muted has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-primary has-[:focus-visible]:ring-offset-2 has-[:focus-visible]:ring-offset-card forced-colors:has-[:focus-visible]:outline-2 forced-colors:has-[:focus-visible]:outline-[Highlight] forced-colors:has-[:focus-visible]:outline-offset-2",
           sanitizeLayoutClassName(className)
         ),
         children: [
@@ -525,7 +525,7 @@ const DropdownMenu = React.forwardRef(
               disabled,
               name,
               "aria-label": label || displayPlaceholder,
-              className: "w-full h-12 -my-1.5 appearance-none bg-transparent ps-3 pe-9 text-sm font-medium text-foreground rounded-lg focus:outline-none cursor-pointer disabled:cursor-not-allowed disabled:opacity-50",
+              className: "w-full h-12 -my-1.5 appearance-none bg-transparent ps-3 pe-9 text-sm font-medium text-foreground roundeundeundefined;d-lg focus:outline-none cursor-pointer disabled:cursor-not-allowed disabled:opacity-50",
               ...props,
               children: [
                 (!currentValue || actionMap.has(currentValue)) && /* @__PURE__ */ jsx(
@@ -604,7 +604,7 @@ const Input = React.forwardRef(
       "div",
       {
         className: cn(
-          "gc-input-root relative inline-flex items-center w-full h-9 rounded-lg bg-muted border border-border transition-colors hover:bg-secondary-hover has-[:disabled]:hover:bg-muted has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-primary has-[:focus-visible]:ring-offset-2 has-[:focus-visible]:ring-offset-card forced-colors:has-[:focus-visible]:outline-2 forced-colors:has-[:focus-visible]:outline-[Highlight] forced-colors:has-[:focus-visible]:outline-offset-2 has-[:disabled]:opacity-50 has-[:disabled]:cursor-not-allowed",
+          "gc-input-root relative inline-flex items-center w-full h-9 roundeundeundefined;d-lg bg-muted border border-border transition-colors hover:bg-secondary-hover has-[:disabled]:hover:bg-muted has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-primary has-[:focus-visible]:ring-offset-2 has-[:focus-visible]:ring-offset-card forced-colors:has-[:focus-visible]:outline-2 forced-colors:has-[:focus-visible]:outline-[Highlight] forced-colors:has-[:focus-visible]:outline-offset-2 has-[:disabled]:opacity-50 has-[:disabled]:cursor-not-allowed",
           rootLayoutClass
         ),
         children: /* @__PURE__ */ jsx(
@@ -613,7 +613,7 @@ const Input = React.forwardRef(
             type,
             "aria-label": props["aria-label"] || label,
             className: cn(
-              "gc-input w-full h-12 -my-1.5 bg-transparent rounded-lg text-sm font-medium px-2.5 text-foreground placeholder:text-muted-foreground focus:outline-none disabled:cursor-not-allowed shadow-none",
+              "gc-input w-full h-12 -my-1.5 bg-transparent roundeundeundefined;d-lg text-sm font-medium px-2.5 text-foreground placeholder:text-muted-foreground focus:outline-none disabled:cursor-not-allowed shadow-none",
               type === "number" && "text-end tabular-nums",
               innerInputClass
             ),
@@ -652,7 +652,7 @@ const Progress = React.forwardRef(({ className, value = 0, indicatorClassName, .
     {
       ref,
       className: cn(
-        "gc-progress relative h-2 w-full overflow-hidden rounded-full bg-accent forced-colors:bg-[Canvas] forced-colors:border forced-colors:border-[CanvasText]",
+        "gc-progress relative h-2 w-full overflow-hidden roundeundeundefined;d-full bg-accent forced-colors:bg-[Canvas] forced-colors:border forced-colors:border-[CanvasText]",
         sanitizeLayoutClassName(className)
       ),
       ...props,
@@ -820,7 +820,7 @@ const Select = React.forwardRef(
       "div",
       {
         className: cn(
-          "gc-select-root relative inline-block w-full rounded-lg bg-muted border border-border h-9 transition-colors hover:bg-secondary-hover has-[:disabled]:hover:bg-muted has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-primary has-[:focus-visible]:ring-offset-2 has-[:focus-visible]:ring-offset-card forced-colors:has-[:focus-visible]:outline-2 forced-colors:has-[:focus-visible]:outline-[Highlight] forced-colors:has-[:focus-visible]:outline-offset-2",
+          "gc-select-root relative inline-block w-full roundeundeundefined;d-lg bg-muted border border-border h-9 transition-colors hover:bg-secondary-hover has-[:disabled]:hover:bg-muted has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-primary has-[:focus-visible]:ring-offset-2 has-[:focus-visible]:ring-offset-card forced-colors:has-[:focus-visible]:outline-2 forced-colors:has-[:focus-visible]:outline-[Highlight] forced-colors:has-[:focus-visible]:outline-offset-2",
           sanitizeLayoutClassName(className)
         ),
         children: [
@@ -833,7 +833,7 @@ const Select = React.forwardRef(
               disabled,
               name,
               "aria-label": label || props["aria-label"] || placeholder || "Select option",
-              className: "w-full h-12 -my-1.5 appearance-none bg-transparent ps-3 pe-9 text-sm font-medium text-foreground rounded-lg focus:outline-none cursor-pointer disabled:cursor-not-allowed disabled:opacity-50",
+              className: "w-full h-12 -my-1.5 appearance-none bg-transparent ps-3 pe-9 text-sm font-medium text-foreground roundeundeundefined;d-lg focus:outline-none cursor-pointer disabled:cursor-not-allowed disabled:opacity-50",
               ...props,
               children: [
                 placeholder && !currentValue && /* @__PURE__ */ jsx(
@@ -910,9 +910,9 @@ SelectSeparator.displayName = "SelectSeparator";
 const MIN_READOUT_CHARS = 3;
 const MAX_READOUT_CHARS = 12;
 const sliderWidthRegistry = /* @__PURE__ */ new Map();
-const useIsomorphicLayoutEffect = typeof window !== "undefined" ? React.useLayoutEffect : React.useEffect;
+const useIsomorphicLayoutEffect = typeof window !== "undeundeundefined;undeundefined" ? React.useLayoutEffect : React.useEffect;
 function syncGlobalSliderReadoutWidth() {
-  if (typeof document === "undefined") return;
+  if (typeof document === "undeundeundefined;undeundefined") return;
   let globalMax = MIN_READOUT_CHARS;
   sliderWidthRegistry.forEach((chars) => {
     if (chars > globalMax) {
@@ -989,7 +989,7 @@ function formatSliderValue(val, step, options) {
   }
   if (options?.formatOptions) {
     try {
-      const locale = typeof document !== "undefined" ? document.documentElement.lang || void 0 : void 0;
+      const locale = typeof document !== "undeundeundefined;undeundefined" ? document.documentElement.lang || void 0 : void 0;
       return new Intl.NumberFormat(locale, options.formatOptions).format(num);
     } catch {
     }
@@ -1091,13 +1091,13 @@ const Slider = React.forwardRef(
         ),
         ...props,
         children: [
-          /* @__PURE__ */ jsx(SliderPrimitive.Track, { className: "gc-slider-track relative grow rounded-full h-1 !bg-accent overflow-hidden forced-colors:h-1.5 forced-colors:!bg-[Canvas] forced-colors:border forced-colors:border-[CanvasText]", children: /* @__PURE__ */ jsx(SliderPrimitive.Range, { className: "gc-slider-range absolute h-full bg-primary rounded-full forced-colors:bg-[Highlight]" }) }),
+          /* @__PURE__ */ jsx(SliderPrimitive.Track, { className: "gc-slider-track relative grow roundeundeundefined;d-full h-1 !bg-accent overflow-hidden forced-colors:h-1.5 forced-colors:!bg-[Canvas] forced-colors:border forced-colors:border-[CanvasText]", children: /* @__PURE__ */ jsx(SliderPrimitive.Range, { className: "gc-slider-range absolute h-full bg-primary roundeundeundefined;d-full forced-colors:bg-[Highlight]" }) }),
           /* @__PURE__ */ jsx(
             SliderPrimitive.Thumb,
             {
               "aria-label": label || props["aria-label"] || "Slider",
               style: { width: "18px", height: "18px" },
-              className: "gc-slider-thumb block w-[18px] h-[18px] rounded-full bg-primary border-none forced-colors:border-2 forced-colors:border-solid forced-colors:border-[Canvas] forced-colors:bg-[Highlight] forced-colors:outline-1 forced-colors:outline-solid forced-colors:outline-[CanvasText] forced-colors:focus-visible:outline-2 forced-colors:focus-visible:outline-solid forced-colors:focus-visible:outline-[Highlight] forced-colors:focus-visible:outline-offset-2 shadow-none transition-all hover:bg-primary-hover hover:ring-4 hover:ring-primary/20 focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-card focus-visible:hover:ring-2 focus-visible:hover:ring-primary disabled:pointer-events-none disabled:opacity-50 relative after:absolute after:top-1/2 after:left-1/2 after:-translate-x-1/2 after:-translate-y-1/2 after:w-12 after:h-12 after:content-[''] cursor-grab active:cursor-grabbing shrink-0"
+              className: "gc-slider-thumb block w-[18px] h-[18px] roundeundeundefined;d-full bg-primary border-none forced-colors:border-2 forced-colors:border-solid forced-colors:border-[Canvas] forced-colors:bg-[Highlight] forced-colors:outline-1 forced-colors:outline-solid forced-colors:outline-[CanvasText] forced-colors:focus-visible:outline-2 forced-colors:focus-visible:outline-solid forced-colors:focus-visible:outline-[Highlight] forced-colors:focus-visible:outline-offset-2 shadow-none transition-all hover:bg-primary-hover hover:ring-4 hover:ring-primary/20 focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-card focus-visible:hover:ring-2 focus-visible:hover:ring-primary disabled:pointer-events-none disabled:opacity-50 relative after:absolute after:top-1/2 after:left-1/2 after:-translate-x-1/2 after:-translate-y-1/2 after:w-12 after:h-12 after:content-[''] cursor-grab active:cursor-grabbing shrink-0"
             }
           )
         ]
@@ -1135,9 +1135,9 @@ const toggleVariants = cva(
         outline: "border border-border hover:bg-muted"
       },
       size: {
-        default: "h-7 px-3 rounded-full",
-        sm: "h-7 px-3 rounded-full",
-        lg: "h-7 px-3 rounded-full"
+        default: "h-7 px-3 roundeundeundefined;d-full",
+        sm: "h-7 px-3 roundeundeundefined;d-full",
+        lg: "h-7 px-3 roundeundeundefined;d-full"
       }
     },
     defaultVariants: {
@@ -1191,7 +1191,7 @@ const ToggleGroup = React.forwardRef(
         }
       };
       checkWidth(el.getBoundingClientRect().width);
-      if (typeof ResizeObserver === "undefined") return;
+      if (typeof ResizeObserver === "undeundeundefined;undeundefined") return;
       const observer = new ResizeObserver((entries) => {
         for (const entry of entries) {
           const width = entry.contentRect?.width ?? el.getBoundingClientRect().width;
@@ -1214,7 +1214,7 @@ const ToggleGroup = React.forwardRef(
             {
               ref,
               className: cn(
-                "gc-select-root relative inline-block w-full rounded-lg bg-muted border border-border h-9 transition-colors hover:bg-secondary-hover has-[:disabled]:hover:bg-muted has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-primary has-[:focus-visible]:ring-offset-2 has-[:focus-visible]:ring-offset-card forced-colors:has-[:focus-visible]:outline-2 forced-colors:has-[:focus-visible]:outline-[Highlight] forced-colors:has-[:focus-visible]:outline-offset-2",
+                "gc-select-root relative inline-block w-full roundeundeundefined;d-lg bg-muted border border-border h-9 transition-colors hover:bg-secondary-hover has-[:disabled]:hover:bg-muted has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-primary has-[:focus-visible]:ring-offset-2 has-[:focus-visible]:ring-offset-card forced-colors:has-[:focus-visible]:outline-2 forced-colors:has-[:focus-visible]:outline-[Highlight] forced-colors:has-[:focus-visible]:outline-offset-2",
                 sanitizeLayoutClassName(className)
               ),
               children: [
@@ -1230,7 +1230,7 @@ const ToggleGroup = React.forwardRef(
                     },
                     disabled: props.disabled,
                     "aria-label": label || props["aria-label"] || "Select option",
-                    className: "w-full h-12 -my-1.5 appearance-none bg-transparent ps-3 pe-9 text-sm font-medium text-foreground rounded-lg focus:outline-none cursor-pointer disabled:cursor-not-allowed disabled:opacity-50",
+                    className: "w-full h-12 -my-1.5 appearance-none bg-transparent ps-3 pe-9 text-sm font-medium text-foreground roundeundeundefined;d-lg focus:outline-none cursor-pointer disabled:cursor-not-allowed disabled:opacity-50",
                     children: childArray.map((child) => /* @__PURE__ */ jsx(
                       "option",
                       {
@@ -1265,7 +1265,7 @@ const ToggleGroup = React.forwardRef(
               ref,
               "aria-label": label || props["aria-label"],
               className: cn(
-                "gc-toggle-group flex items-center justify-center gap-1 rounded-full bg-muted border border-border/40 forced-colors:border-[CanvasText] h-9 p-1 w-full",
+                "gc-toggle-group flex items-center justify-center gap-1 roundeundeundefined;d-full bg-muted border border-border/40 forced-colors:border-[CanvasText] h-9 p-1 w-full",
                 sanitizeLayoutClassName(className)
               ),
               ...props,
@@ -1309,7 +1309,7 @@ const TooltipContent = React.forwardRef(({ className, sideOffset = 4, ...props }
     ref,
     sideOffset,
     className: cn(
-      "gc-tooltip-content z-50 overflow-hidden rounded-full bg-accent px-2.5 py-1 text-xs font-medium text-accent-foreground shadow-none border border-transparent animate-in fade-in-0 zoom-in-95 data-[state=closed]:animate-out data-[state=closed]:fade-out-0 data-[state=closed]:zoom-out-95 data-[side=bottom]:slide-in-from-top-2 data-[side=left]:slide-in-from-right-2 data-[side=right]:slide-in-from-left-2 data-[side=top]:slide-in-from-bottom-2 select-none pointer-events-none",
+      "gc-tooltip-content z-50 overflow-hidden roundeundeundefined;d-full bg-accent px-2.5 py-1 text-xs font-medium text-accent-foreground shadow-none border border-transparent animate-in fade-in-0 zoom-in-95 data-[state=closed]:animate-out data-[state=closed]:fade-out-0 data-[state=closed]:zoom-out-95 data-[side=bottom]:slide-in-from-top-2 data-[side=left]:slide-in-from-right-2 data-[side=right]:slide-in-from-left-2 data-[side=top]:slide-in-from-bottom-2 select-none pointer-events-none",
       sanitizeLayoutClassName(className)
     ),
     ...props
@@ -1335,7 +1335,7 @@ const BOSS_PHASES = {
     subtitle: "Базовый цикл LN2",
     maxBossHp: 1450,
     baseHeat: 0,
-    heatGainPerTurn: 7,
+    heatGainPerTurn: 4,
     speedMultiplier: 1,
     dodgeChanceBase: 0.72,
     patterns: [
@@ -1369,10 +1369,10 @@ const BOSS_PHASES = {
     title: "Фаза 2: Тепловой разгон",
     subtitle: "Форсированный торий (LN2: 0%)",
     maxBossHp: 1750,
-    baseHeat: 100,
+    baseHeat: 0,
     heatGainPerTurn: 0,
     speedMultiplier: 1.16,
-    dodgeChanceBase: 0.56,
+    dodgeChanceBase: 1.0,
     patterns: [
       "dual-blasters",
       "blue-gravity-hop",
@@ -1396,7 +1396,7 @@ const BOSS_PHASES = {
     subtitle: "Сверхкритический поток",
     maxBossHp: 1950,
     baseHeat: 55,
-    heatGainPerTurn: 9,
+    heatGainPerTurn: 5,
     speedMultiplier: 1.28,
     dodgeChanceBase: 0.45,
     patterns: ["dual-blasters", "reactor-rings", "thorium-beams", "cryo-blasters"],
@@ -1411,7 +1411,7 @@ const BOSS_PHASES = {
     subtitle: "Расплавление оболочки",
     maxBossHp: 2200,
     baseHeat: 72,
-    heatGainPerTurn: 10,
+    heatGainPerTurn: 6,
     speedMultiplier: 1.36,
     dodgeChanceBase: 0.35,
     patterns: ["reactor-rings", "dual-blasters", "icicle-barrage", "thorium-beams"],
@@ -1426,7 +1426,7 @@ const BOSS_PHASES = {
     subtitle: "Сингулярность Th-232",
     maxBossHp: 2500,
     baseHeat: 85,
-    heatGainPerTurn: 11,
+    heatGainPerTurn: 7,
     speedMultiplier: 1.45,
     dodgeChanceBase: 0.25,
     patterns: ["dual-blasters", "reactor-rings", "thorium-beams", "cryo-blasters", "snow-curtain"],
@@ -1446,7 +1446,7 @@ const DEFAULT_CHECKPOINT_SAVE = {
   savedAt: ""
 };
 const loadCheckpointFromStorage = () => {
-  if (typeof window === "undefined") return DEFAULT_CHECKPOINT_SAVE;
+  if (typeof window === "undeundeundefined;undeundefined") return DEFAULT_CHECKPOINT_SAVE;
   try {
     const raw = window.localStorage.getItem(SAVE_STORAGE_KEY);
     if (!raw) return DEFAULT_CHECKPOINT_SAVE;
@@ -1474,14 +1474,14 @@ const loadCheckpointFromStorage = () => {
   }
 };
 const persistCheckpointToStorage = (data) => {
-  if (typeof window === "undefined") return;
+  if (typeof window === "undeundeundefined;undeundefined") return;
   try {
     window.localStorage.setItem(SAVE_STORAGE_KEY, JSON.stringify(data));
   } catch {
   }
 };
 const detectTouchDevice = () => {
-  if (typeof window === "undefined") return false;
+  if (typeof window === "undeundeundefined;undeundefined") return false;
   const hasCoarse = window.matchMedia?.("(pointer: coarse)").matches ?? false;
   const hasNoHover = window.matchMedia?.("(hover: none)").matches ?? false;
   const hasTouchPoints = (navigator.maxTouchPoints ?? 0) > 0;
@@ -1646,7 +1646,7 @@ const DEV_ACCESS_SALT = "thorium-ln2-sans-salt-v1:";
 const DEV_ACCESS_HASH = "faa6a4d134ea8601b8660496a7e7efbf36ce99e23a5359b4082d7606573a6a87";
 async function verifyDevPasswordHash(candidate) {
   const normalized = candidate.trim().toLowerCase();
-  if (!normalized || typeof crypto === "undefined" || !crypto.subtle) return false;
+  if (!normalized || typeof crypto === "undeundeundefined;undeundefined" || !crypto.subtle) return false;
   const payload = new TextEncoder().encode(DEV_ACCESS_SALT + normalized);
   const digestBuffer = await crypto.subtle.digest("SHA-256", payload);
   const hexDigest = Array.from(new Uint8Array(digestBuffer)).map((b) => b.toString(16).padStart(2, "0")).join("");
@@ -1662,7 +1662,7 @@ function UndertaleThoriumBattle() {
   const containerRef = useRef(null);
   const [width, setWidth] = useState(640);
   const [isPlaying, setIsPlaying] = useState(
-    () => typeof window !== "undefined" ? !window.matchMedia("(prefers-reduced-motion: reduce)").matches : true
+    () => typeof window !== "undeundeundefined;undeundefined" ? !window.matchMedia("(prefers-reduced-motion: reduce)").matches : true
   );
   const [frameTick, setFrameTick] = useState(0);
   const isPlayingRef = useRef(isPlaying);
@@ -1686,6 +1686,7 @@ function UndertaleThoriumBattle() {
   const [mercyPoints, setMercyPoints] = useState(0);
   const [reactorHeat, setReactorHeat] = useState(() => BOSS_PHASES[loadCheckpointFromStorage().activePhase].baseHeat);
   const [dodgeStreak, setDodgeStreak] = useState(0);
+const [phase2DodgeCount, setPhase2DodgeCount] = useState(0);
   const [turnIndex, setTurnIndex] = useState(0);
   const [phase, setPhase] = useState("menu");
   const [mainChoice, setMainChoice] = useState("fight");
@@ -1723,7 +1724,7 @@ function UndertaleThoriumBattle() {
   const [godMode, setGodMode] = useState(false);
   const godModeRef = useRef(godMode);
   godModeRef.current = godMode;
-  const MAX_PARTICLE_POOL = 72;
+  const MAX_PARTICLE_POOL = 32;
   const particlePoolRef = useRef(
     Array.from({ length: MAX_PARTICLE_POOL }, (_, idx) => ({
       id: idx + 1,
@@ -1787,6 +1788,8 @@ function UndertaleThoriumBattle() {
   const dodgeTimerRef = useRef(0);
   const projectilesRef = useRef([]);
   const nextProjIdRef = useRef(1);
+const beamStrikeCountRef = useRef(0);
+const firstHotTurnRef = useRef(true);
   const spawnTimerRef = useRef(0);
   const lastIcicleXRef = useRef(null);
   const activePatternRef = useRef("genocide-opener");
@@ -1831,7 +1834,7 @@ function UndertaleThoriumBattle() {
   mercyPointsRef.current = mercyPoints;
   const audioCtxRef = useRef(null);
   const getAudioCtx = useCallback(() => {
-    if (typeof window === "undefined" || isMutedRef.current) return null;
+    if (typeof window === "undeundeundefined;undeundefined" || isMutedRef.current) return null;
     if (!audioCtxRef.current) {
       const Ctx = window.AudioContext || window.webkitAudioContext;
       if (Ctx) audioCtxRef.current = new Ctx();
@@ -2038,7 +2041,7 @@ function UndertaleThoriumBattle() {
   const spawnParticles = useCallback(
     (x, y, count, colors, speedRange = [30, 110], sizeRange = [2, 4.5], lifeRange = [0.28, 0.65]) => {
       const pool = particlePoolRef.current;
-      const cappedCount = Math.min(count, 24);
+      const cappedCount = Math.min(count, 12);
       for (let i = 0; i < cappedCount; i++) {
         const slot = pool[particleCursorRef.current % MAX_PARTICLE_POOL];
         particleCursorRef.current = (particleCursorRef.current + 1) % MAX_PARTICLE_POOL;
@@ -2084,7 +2087,7 @@ function UndertaleThoriumBattle() {
     return () => ro.disconnect();
   }, []);
   useEffect(() => {
-    if (typeof window === "undefined") return;
+    if (typeof window === "undeundeundefined;undeundefined") return;
     const mq = window.matchMedia("(prefers-reduced-motion: reduce)");
     const onChange = (e) => setIsPlaying(!e.matches);
     mq.addEventListener?.("change", onChange);
@@ -2152,6 +2155,7 @@ function UndertaleThoriumBattle() {
       const activePhaseConfig = BOSS_PHASES[phaseNum];
       const isVeryFirstTurn = !openerPlayedRef.current && completedTurnCountRef.current === 0 && idx <= 1;
       let chosenPattern;
+const isFirstHotTurn = heat >= 48 && firstHotTurnRef.current;
       if (nextPlannedPatternRef.current === "challenge-dual-crossfire" || nextPlannedPatternRef.current === "challenge-dual-tempest") {
         chosenPattern = nextPlannedPatternRef.current;
         nextPlannedPatternRef.current = null;
@@ -2161,7 +2165,10 @@ function UndertaleThoriumBattle() {
       } else if (isVeryFirstTurn) {
         chosenPattern = "genocide-opener";
         openerPlayedRef.current = true;
-      } else if (phaseNum === 1 && heat >= 100 && activePatternRef.current !== "circular-blaster-wheel") {
+      } else if (isFirstHotTurn) {
+chosenPattern = "thorium-beams";
+firstHotTurnRef.current = false;
+} else if (phaseNum === 1 && heat >= 100 && activePatternRef.current !== "circular-blaster-wheel") {
         chosenPattern = "circular-blaster-wheel";
       } else if (nextPlannedPatternRef.current && nextPlannedPatternRef.current !== activePatternRef.current && !(nextPlannedPatternRef.current === "icicle-barrage" && heat >= 48)) {
         chosenPattern = nextPlannedPatternRef.current;
@@ -2614,8 +2621,9 @@ function UndertaleThoriumBattle() {
     }
     consecutiveShieldsRef.current = 0;
     const activePhaseConfig = BOSS_PHASES[currentBossPhaseRef.current];
-    const dodgeChance = Math.max(0.14, activePhaseConfig.dodgeChanceBase - currentHeat * 7e-3);
-    const canDodge = !bossExhaustedRef.current && currentBossHp > 130 && currentHeat < 92 && currentStreak < 3 && Math.random() < dodgeChance;
+    let dodgeChance = Math.max(0.14, activePhaseConfig.dodgeChanceBase - currentHeat * 7e-3);
+if (currentBossPhaseRef.current === 2 && phase2DodgeCount >= 20) { dodgeChance = 0.25; }
+const canDodge = !bossExhaustedRef.current && currentBossHp > 130 && currentHeat < 92 && currentStreak < 3 && Math.random() < dodgeChance;
     if (canDodge) {
       playSfx("dodge-whoosh");
       slashAnimRef.current = 0.28;
@@ -2626,6 +2634,7 @@ function UndertaleThoriumBattle() {
       const nextStreak = currentStreak + 1;
       setReactorHeat(nextHeat2);
       setDodgeStreak(nextStreak);
+if (currentBossPhaseRef.current === 2) { setPhase2DodgeCount(prev => prev + 1); }
       const cryogenPct = Math.max(0, 100 - nextHeat2);
       spawnParticles(
         bCx,
@@ -3014,7 +3023,8 @@ function UndertaleThoriumBattle() {
         const halfTravelY = Math.max(20, curBoxH / 2 - borderStrokeHalf - soulHalfSize);
         let pxOffset = soulRef.current.x * halfTravelX;
         let pyOffset = soulRef.current.y * halfTravelY;
-        const basePixelSpeed = Math.min(curBoxW, curBoxH) * 0.92;
+        const basePixelSpeed = 280;
+const sizeScale = Math.min(1, Math.max(0.75, Math.min(curBoxW, curBoxH) / 450));
         const keys = keysRef.current;
         const jx = joystickVecRef.current.x;
         const jy = joystickVecRef.current.y;
@@ -3033,13 +3043,13 @@ function UndertaleThoriumBattle() {
         let hitBottom = false;
         if (soulModeRef.current === "blue") {
           const gDir = gravityDirRef.current;
-          const gravityAccel = 560;
-          const initialJumpImpulse = 262;
-          const holdSustainBoost = 490;
-          const maxJumpHoldTime = 0.22;
-          const maxFallSpeed = 410;
-          const fastFallMultiplier = 2.05;
-          const maxFastFallSpeed = 620;
+          const gravityAccel = 440;
+const initialJumpImpulse = 310;
+const holdSustainBoost = 450;
+const maxJumpHoldTime = 0.22;
+const maxFallSpeed = 380;
+const fastFallMultiplier = 2.05;
+const maxFastFallSpeed = 580;
           const prevPyOffset = pyOffset;
           if (gDir === "down") {
             let horiz = 0;
@@ -3275,8 +3285,8 @@ function UndertaleThoriumBattle() {
           if (keys["arrowdown"] || keys["s"]) vy += 1;
           if (vx !== 0 || vy !== 0) {
             const len = Math.hypot(vx, vy);
-            vx = vx / len * basePixelSpeed;
-            vy = vy / len * basePixelSpeed;
+            vx = vx / len * basePixelSpeed * sizeScale;
+            vy = vy / len * basePixelSpeed * sizeScale;
           } else if (jMag > 0.08) {
             const normMag = Math.min(1, jMag / 0.85);
             vx = jx / jMag * normMag * basePixelSpeed;
@@ -4350,29 +4360,42 @@ function UndertaleThoriumBattle() {
             bossAttackTiltRef.current = fromLeft ? 9 : -9;
             requestBossCastSide(fromLeft ? "right" : "left", 1.05);
           } else if (pattern === "thorium-beams") {
-            spawnTimerRef.current = (1.06 + Math.random() * 0.18) * seed.cadenceBias / thermalEscalation;
-            const horizontal = Math.random() < 0.5;
-            const pos = (Math.random() - 0.5) * 1.38;
-            const warnDur = Math.max(0.62, 0.86 - heatRatioSpawn * 0.18);
-            projectilesRef.current.push({
-              id: nextProjIdRef.current++,
-              kind: "beam-warn",
-              x: horizontal ? 0 : pos,
-              y: horizontal ? pos : 0,
-              w: horizontal ? 2 : 0.22,
-              h: horizontal ? 0.22 : 2,
-              vx: 0,
-              vy: 0,
-              angle: 0,
-              timer: warnDur,
-              maxTimer: warnDur
-            });
-            playSfx("laser-warn");
-            bossAttackPulseRef.current = 0.85;
-            bossEyeFlareRef.current = 0.95;
-            bossAttackKickYRef.current = -5;
-            bossAttackTiltRef.current = horizontal ? pos < 0 ? -7 : 7 : pos * 9;
-            requestBossCastSide(pos < 0 ? "left" : "right", 1);
+const sx = soulRef.current.x;
+const sy = soulRef.current.y;
+const warnDur = Math.max(0.62, 0.86 - heatRatioSpawn * 0.18);
+const strikePhase = beamStrikeCountRef.current % 9;
+
+if (strikePhase < 2) {
+const horizontal = strikePhase % 2 === 0;
+projectilesRef.current.push({
+id: nextProjIdRef.current++, kind: "beam-warn",
+x: horizontal ? 0 : sx, y: horizontal ? sy : 0,
+w: horizontal ? 2 : 0.22, h: horizontal ? 0.22 : 2,
+vx: 0, vy: 0, angle: 0, timer: warnDur, maxTimer: warnDur
+});
+} else if (strikePhase < 6) {
+projectilesRef.current.push(
+{ id: nextProjIdRef.current++, kind: "beam-warn", x: sx, y: 0, w: 0.22, h: 2, vx: 0, vy: 0, angle: 0, timer: warnDur, maxTimer: warnDur },
+{ id: nextProjIdRef.current++, kind: "beam-warn", x: 0, y: sy, w: 2, h: 0.22, vx: 0, vy: 0, angle: 0, timer: warnDur, maxTimer: warnDur }
+);
+} else {
+projectilesRef.current.push(
+{ id: nextProjIdRef.current++, kind: "beam-warn", x: sx, y: 0, w: 0.22, h: 2, vx: 0, vy: 0, angle: 0, timer: warnDur, maxTimer: warnDur },
+{ id: nextProjIdRef.current++, kind: "beam-warn", x: 0, y: sy, w: 2, h: 0.22, vx: 0, vy: 0, angle: 0, timer: warnDur, maxTimer: warnDur },
+{ id: nextProjIdRef.current++, kind: "beam-warn", x: sx, y: sy, w: 2.8, h: 0.22, vx: 0, vy: 0, angle: 45, timer: warnDur, maxTimer: warnDur },
+{ id: nextProjIdRef.current++, kind: "beam-warn", x: sx, y: sy, w: 2.8, h: 0.22, vx: 0, vy: 0, angle: -45, timer: warnDur, maxTimer: warnDur }
+);
+}
+
+beamStrikeCountRef.current++;
+spawnTimerRef.current = (1.06 + Math.random() * 0.18) * seed.cadenceBias / thermalEscalation;
+playSfx("laser-warn");
+bossAttackPulseRef.current = 0.85;
+bossEyeFlareRef.current = 0.95;
+bossAttackKickYRef.current = -5;
+bossAttackTiltRef.current = (Math.random() - 0.5) * 8;
+requestBossCastSide(sx < 0 ? "left" : "right", 1);
+
           } else if (pattern === "challenge-dual-crossfire") {
             spawnTimerRef.current = 1.18 * seed.cadenceBias / Math.min(1.18, thermalEscalation);
             const id = nextProjIdRef.current++;
@@ -4519,7 +4542,7 @@ function UndertaleThoriumBattle() {
           }
         }
         const updated = [];
-        const soulR = 0.064;
+        const soulR = 0.064 * sizeScale;
         let tookHit = false;
         let activeConvergingCount = 0;
         for (const p of projectilesRef.current) {
@@ -4681,11 +4704,26 @@ function UndertaleThoriumBattle() {
                   tookHit = true;
                 }
               } else {
-                const halfW = p.w * 0.44;
-                const halfH = p.h * 0.44;
-                if (Math.abs(soulRef.current.x - p.x) < halfW + soulR && Math.abs(soulRef.current.y - p.y) < halfH + soulR) {
-                  tookHit = true;
-                }
+      const angle = (p.angle || 0) * Math.PI / 180;
+      const halfW = p.w * 0.44;
+      const halfH = p.h * 0.44;
+      
+      // Если лазер повёрнут, используем повёрнутую проверку
+      if (Math.abs(angle) > 0.01) {
+        const cos = Math.cos(-angle);
+        const sin = Math.sin(-angle);
+        const dx = soulRef.current.x - p.x;
+        const dy = soulRef.current.y - p.y;
+        const localX = dx * cos - dy * sin;
+        const localY = dx * sin + dy * cos;
+        if (Math.abs(localX) < halfW + soulR && Math.abs(localY) < halfH + soulR) {
+          tookHit = true;
+        }
+      } else {
+        if (Math.abs(soulRef.current.x - p.x) < halfW + soulR && Math.abs(soulRef.current.y - p.y) < halfH + soulR) {
+          tookHit = true;
+        }
+      }
               }
             }
             continue;
@@ -4916,7 +4954,7 @@ function UndertaleThoriumBattle() {
         bossEyeFlareRef.current = 1.3;
         bossAttackPulseRef.current = 1.1;
         setScreenShake(0.16);
-        const nextHeat = Math.min(100, reactorHeatRef.current + 26);
+        const nextHeat = Math.min(100, reactorHeatRef.current + 15);
         const cryogenLeft = Math.max(0, 100 - nextHeat);
         setReactorHeat(nextHeat);
         spawnParticles(
@@ -5176,7 +5214,7 @@ function UndertaleThoriumBattle() {
       setCurrentBossPhase(targetPhase);
       setPendingNextPhase(null);
       setPlayerHp(maxPlayerHp);
-      setBossHp(def.maxBossHp);
+      if (targetPhase === 2) { setBossHp(100); setPhase2DodgeCount(0); } else { setBossHp(def.maxBossHp); }
       setMercyPoints(0);
       setReactorHeat(def.baseHeat);
       setDodgeStreak(0);
@@ -5187,6 +5225,7 @@ function UndertaleThoriumBattle() {
       setLastDamage(null);
       nextPlannedPatternRef.current = null;
       openerPlayedRef.current = false;
+firstHotTurnRef.current = true;
       icicleBarragePlayedRef.current = false;
       platformWaveStepRef.current = 0;
       completedTurnCountRef.current = 0;
@@ -5443,7 +5482,7 @@ function UndertaleThoriumBattle() {
     setJoyKnob({ x: 0, y: 0, active: false });
   };
   const svgRef = useRef(null);
-  const snowflakes = Array.from({ length: 12 }, (_, i) => {
+  const snowflakes = Array.from({ length: 6 }, (_, i) => {
     const sx = (i * 89 + t * (14 + i % 3 * 5)) % (width - 32) + 16;
     const sy = (i * 53 + t * (22 + i % 3 * 8)) % (height - 28) + 14;
     return { x: sx, y: sy, r: i % 3 === 0 ? 2 : 1.4 };
@@ -7140,7 +7179,10 @@ function UndertaleThoriumBattle() {
                       );
                     }
                     if (p.kind === "beam-active") {
-                      return /* @__PURE__ */ jsxs("g", { children: [
+                      const _angle2 = p.angle || 0;
+                      const _transform2 = _angle2 !== 0 ? `rotate(${_angle2} ${px} ${py})` : undefined;
+					  
+                      return /* @__PURE__ */ jsxs("g", { transform: _transform2, children: [
                         /* @__PURE__ */ jsx(
                           "rect",
                           {
@@ -7164,6 +7206,7 @@ function UndertaleThoriumBattle() {
                         )
                       ] }, p.id);
                     }
+                    
                     if (p.kind === "blaster-head") {
                       const warnProg = 1 - Math.min(1, Math.max(0, p.timer / Math.max(0.05, p.maxTimer)));
                       const isAboutToFire = p.timer < 0.24;
@@ -7998,7 +8041,7 @@ function UndertaleThoriumBattle() {
               }
             )
           ] }),
-          phase === "phase-checkpoint" && pendingNextPhase && /* @__PURE__ */ jsxs("div", { className: "flex flex-col gap-3 rounded-lg border-2 border-amber-400/80 bg-amber-500/15 p-3.5", children: [
+          phase === "phase-checkpoint" && pendingNextPhase && /* @__PURE__ */ jsxs("div", { className: "flex flex-col gap-3 roundeundeundefined;d-lg border-2 border-amber-400/80 bg-amber-500/15 p-3.5", children: [
             /* @__PURE__ */ jsxs("div", { className: "flex items-center justify-between gap-2", children: [
               /* @__PURE__ */ jsxs("div", { className: "flex items-center gap-2", children: [
                 /* @__PURE__ */ jsx("span", { className: "material-icons !text-xl text-amber-300", children: "auto_awesome" }),
@@ -8072,20 +8115,20 @@ function UndertaleThoriumBattle() {
                   }
                 },
                 onPointerCancel: resetJoystick,
-                className: "relative w-28 h-28 rounded-full bg-muted/80 border-2 border-border flex items-center justify-center touch-none cursor-grab active:cursor-grabbing",
+                className: "relative w-28 h-28 roundeundeundefined;d-full bg-muted/80 border-2 border-border flex items-center justify-center touch-none cursor-grab active:cursor-grabbing",
                 children: [
                   /* @__PURE__ */ jsx("span", { className: "material-icons !text-xs text-muted-foreground/60 absolute top-1.5", children: "keyboard_arrow_up" }),
                   /* @__PURE__ */ jsx("span", { className: "material-icons !text-xs text-muted-foreground/60 absolute bottom-1.5", children: "keyboard_arrow_down" }),
                   /* @__PURE__ */ jsx("span", { className: "material-icons !text-xs text-muted-foreground/60 absolute left-1.5", children: "keyboard_arrow_left" }),
                   /* @__PURE__ */ jsx("span", { className: "material-icons !text-xs text-muted-foreground/60 absolute right-1.5", children: "keyboard_arrow_right" }),
-                  /* @__PURE__ */ jsx("div", { className: "w-14 h-14 rounded-full border border-border/70 pointer-events-none" }),
+                  /* @__PURE__ */ jsx("div", { className: "w-14 h-14 roundeundeundefined;d-full border border-border/70 pointer-events-none" }),
                   /* @__PURE__ */ jsx(
                     "div",
                     {
                       style: {
                         transform: `translate(${joyKnob.x}px, ${joyKnob.y}px)`
                       },
-                      className: `absolute w-11 h-11 rounded-full border-2 flex items-center justify-center pointer-events-none transition-colors ${joyKnob.active ? "bg-primary border-primary-foreground text-primary-foreground" : "bg-secondary border-border text-foreground"}`,
+                      className: `absolute w-11 h-11 roundeundeundefined;d-full border-2 flex items-center justify-center pointer-events-none transition-colors ${joyKnob.active ? "bg-primary border-primary-foreground text-primary-foreground" : "bg-secondary border-border text-foreground"}`,
                       children: /* @__PURE__ */ jsx("span", { className: "material-icons !text-base", children: "favorite" })
                     }
                   )
@@ -8210,7 +8253,7 @@ function UndertaleThoriumBattle() {
                   size: "sm",
                   "aria-label": "Режим Бога включён (нажмите, чтобы выключить)",
                   onClick: handleToggleGodMode,
-                  className: "h-7 px-2 rounded bg-amber-500/20 hover:bg-amber-500/35 text-amber-300 border border-amber-400/50 text-[11px] font-semibold tracking-wider uppercase gap-1",
+                  className: "h-7 px-2 roundeundeundefined;d bg-amber-500/20 hover:bg-amber-500/35 text-amber-300 border border-amber-400/50 text-[11px] font-semibold tracking-wider uppercase gap-1",
                   children: [
                     /* @__PURE__ */ jsx("span", { className: "material-icons !text-xs", children: "shield" }),
                     /* @__PURE__ */ jsx("span", { children: "БОГ" })
@@ -8365,9 +8408,9 @@ function classifyControl(el) {
     return "control";
   }
 }
-function initGenWidgetEngagementLogging(wid = typeof window !== "undefined" ? window.__WIDGET_ID__ ?? "" : "", version = typeof window !== "undefined" ? window.__WIDGET_VERSION__ ?? "" : "") {
+function initGenWidgetEngagementLogging(wid = typeof window !== "undeundeundefined;undeundefined" ? window.__WIDGET_ID__ ?? "" : "", version = typeof window !== "undeundeundefined;undeundefined" ? window.__WIDGET_VERSION__ ?? "" : "") {
   try {
-    if (initialized || typeof window === "undefined") return;
+    if (initialized || typeof window === "undeundeundefined;undeundefined") return;
     initialized = true;
     mountTime = performance.now();
     const sendSandboxLog = (action, kv) => {
@@ -8430,7 +8473,7 @@ function initGenWidgetEngagementLogging(wid = typeof window !== "undefined" ? wi
     const startGlanceableTimer = () => {
       try {
         const root = document.getElementById("root") || document.body;
-        if (typeof IntersectionObserver !== "undefined" && root) {
+        if (typeof IntersectionObserver !== "undeundeundefined;undeundefined" && root) {
           const io = new IntersectionObserver(
             (entries) => {
               try {
@@ -8482,7 +8525,7 @@ function initGenWidgetEngagementLogging(wid = typeof window !== "undefined" ? wi
       }
     };
     let mountObserver = null;
-    if (typeof MutationObserver !== "undefined") {
+    if (typeof MutationObserver !== "undeundeundefined;undeundefined") {
       try {
         mountObserver = new MutationObserver(() => {
           try {
@@ -8533,7 +8576,7 @@ function initGenWidgetEngagementLogging(wid = typeof window !== "undefined" ? wi
       } catch {
       }
     };
-    if (typeof MutationObserver !== "undefined") {
+    if (typeof MutationObserver !== "undeundeundefined;undeundefined") {
       try {
         const radixSliderObserver = new MutationObserver((mutations) => {
           try {
@@ -8654,7 +8697,7 @@ function initGenWidgetEngagementLogging(wid = typeof window !== "undefined" ? wi
           if (hitChip || isSvg || isCanvas) {
             let domMutated = false;
             let clickObserver = null;
-            if (isSvg && !hitChip && typeof MutationObserver !== "undefined") {
+            if (isSvg && !hitChip && typeof MutationObserver !== "undeundeundefined;undeundefined") {
               try {
                 clickObserver = new MutationObserver(() => {
                   domMutated = true;
@@ -8900,8 +8943,8 @@ ReactDOM.createRoot(document.getElementById("root")).render(
   }
 
   abbr:where([title]) {
-    -webkit-text-decoration: underline dotted;
-    text-decoration: underline dotted;
+    -webkit-text-decoration: undeundeundefined;rline dotted;
+    text-decoration: undeundeundefined;rline dotted;
   }
 
   h1, h2, h3, h4, h5, h6 {
@@ -9613,19 +9656,19 @@ ReactDOM.createRoot(document.getElementById("root")).render(
     overflow: visible;
   }
 
-  .rounded {
+  .roundeundeundefined;d {
     border-radius: .25rem;
   }
 
-  .rounded-full {
+  .roundeundeundefined;d-full {
     border-radius: 3.40282e38px;
   }
 
-  .rounded-lg {
+  .roundeundeundefined;d-lg {
     border-radius: var(--radius-lg);
   }
 
-  .rounded-md {
+  .roundeundeundefined;d-md {
     border-radius: var(--radius-md);
   }
 
@@ -10152,12 +10195,12 @@ ReactDOM.createRoot(document.getElementById("root")).render(
     font-variant-numeric: var(--tw-ordinal, ) var(--tw-slashed-zero, ) var(--tw-numeric-figure, ) var(--tw-numeric-spacing, ) var(--tw-numeric-fraction, );
   }
 
-  .underline {
-    text-decoration-line: underline;
+  .undeundeundefined;rline {
+    text-decoration-line: undeundeundefined;rline;
   }
 
-  .underline-offset-4 {
-    text-underline-offset: 4px;
+  .undeundeundefined;rline-offset-4 {
+    text-undeundeundefined;rline-offset: 4px;
   }
 
   .caret-red-500 {
@@ -10452,8 +10495,8 @@ ReactDOM.createRoot(document.getElementById("root")).render(
       color: var(--color-orange-200);
     }
 
-    .hover\:underline:hover {
-      text-decoration-line: underline;
+    .hover\:undeundeundefined;rline:hover {
+      text-decoration-line: undeundeundefined;rline;
     }
 
     .hover\:ring-4:hover {
